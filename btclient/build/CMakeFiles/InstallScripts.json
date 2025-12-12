@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/mirceaqq/BitTorrent-Client/btclient/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

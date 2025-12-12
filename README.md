@@ -1,2 +1,0 @@
-# BitTorrent-Client
-BitTorrent Client

@@ -1,0 +1,42 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/btclient.dir/link.d"
+  "CMakeFiles/btclient.dir/src/bencode.c.o"
+  "CMakeFiles/btclient.dir/src/bencode.c.o.d"
+  "CMakeFiles/btclient.dir/src/config.c.o"
+  "CMakeFiles/btclient.dir/src/config.c.o.d"
+  "CMakeFiles/btclient.dir/src/event_loop.c.o"
+  "CMakeFiles/btclient.dir/src/event_loop.c.o.d"
+  "CMakeFiles/btclient.dir/src/log.c.o"
+  "CMakeFiles/btclient.dir/src/log.c.o.d"
+  "CMakeFiles/btclient.dir/src/main.c.o"
+  "CMakeFiles/btclient.dir/src/main.c.o.d"
+  "CMakeFiles/btclient.dir/src/net.c.o"
+  "CMakeFiles/btclient.dir/src/net.c.o.d"
+  "CMakeFiles/btclient.dir/src/peer.c.o"
+  "CMakeFiles/btclient.dir/src/peer.c.o.d"
+  "CMakeFiles/btclient.dir/src/piece_picker.c.o"
+  "CMakeFiles/btclient.dir/src/piece_picker.c.o.d"
+  "CMakeFiles/btclient.dir/src/rate.c.o"
+  "CMakeFiles/btclient.dir/src/rate.c.o.d"
+  "CMakeFiles/btclient.dir/src/scheduler.c.o"
+  "CMakeFiles/btclient.dir/src/scheduler.c.o.d"
+  "CMakeFiles/btclient.dir/src/sha1.c.o"
+  "CMakeFiles/btclient.dir/src/sha1.c.o.d"
+  "CMakeFiles/btclient.dir/src/storage.c.o"
+  "CMakeFiles/btclient.dir/src/storage.c.o.d"
+  "CMakeFiles/btclient.dir/src/torrent.c.o"
+  "CMakeFiles/btclient.dir/src/torrent.c.o.d"
+  "CMakeFiles/btclient.dir/src/tracker_http.c.o"
+  "CMakeFiles/btclient.dir/src/tracker_http.c.o.d"
+  "CMakeFiles/btclient.dir/src/tui.c.o"
+  "CMakeFiles/btclient.dir/src/tui.c.o.d"
+  "CMakeFiles/btclient.dir/src/util.c.o"
+  "CMakeFiles/btclient.dir/src/util.c.o.d"
+  "btclient"
+  "btclient.pdb"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang C)
+  include(CMakeFiles/btclient.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

@@ -1,0 +1,3 @@
+/home/mirceaqq/BitTorrent-Client/btclient/build/CMakeFiles/btclient.dir
+/home/mirceaqq/BitTorrent-Client/btclient/build/CMakeFiles/edit_cache.dir
+/home/mirceaqq/BitTorrent-Client/btclient/build/CMakeFiles/rebuild_cache.dir
