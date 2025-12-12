@@ -42,6 +42,9 @@
 *.idb
 *.pdb
 
+# Build outputs
+build/
+
 # Kernel Module Compile Results
 *.mod*
 *.cmd
